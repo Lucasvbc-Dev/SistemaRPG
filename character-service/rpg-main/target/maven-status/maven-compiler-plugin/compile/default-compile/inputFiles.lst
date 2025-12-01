@@ -1,0 +1,11 @@
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/Application.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/AuthClient.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/dto/LoginRequest.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/dto/CombatRequest.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/dto/CharacterResponse.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/dto/LoginResponse.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/CharacterClient.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/dto/CombatResponse.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/CombatClient.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/dto/CharacterRequest.java
+/home/ubuntu/rpg-game-backend/rpg-game-backend/rpg-game/backend/rpg-main/src/main/java/com/lucasdev/cli/MenuPrincipal.java

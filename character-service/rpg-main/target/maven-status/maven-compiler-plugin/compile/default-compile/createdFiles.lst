@@ -1,0 +1,12 @@
+com/lucasdev/cli/MenuPrincipal.class
+com/lucasdev/cli/CharacterClient.class
+com/lucasdev/cli/dto/CombatRequest.class
+com/lucasdev/cli/dto/CharacterResponse.class
+com/lucasdev/cli/dto/LoginResponse.class
+com/lucasdev/cli/AuthClient.class
+com/lucasdev/cli/dto/CharacterRequest.class
+com/lucasdev/cli/dto/CombatResponse.class
+com/lucasdev/cli/CharacterClient$1.class
+com/lucasdev/cli/dto/LoginRequest.class
+com/lucasdev/cli/CombatClient.class
+com/lucasdev/cli/Application.class
